@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fakultas & Program Studi - Ma'soem University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Gaya spesifik untuk halaman ini */
+        .content-section { padding: 80px 0; background-color: #f8f8f8; }
+        .content-section h2 { color: #1a237e; font-size: 2.5em; text-align: center; margin-bottom: 50px; }
+        
+        .faculty-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .faculty-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .faculty-card:hover {
+            transform: translateY(-5px);
+            border-left: 5px solid #007bff;
+        }
+        .faculty-card h3 { color: #007bff; margin-bottom: 15px; font-size: 1.5em; }
+        .faculty-card ul { list-style: none; padding-left: 0; }
+        .faculty-card ul li { padding: 5px 0; border-bottom: 1px dotted #ccc; color: #555; }
+        .faculty-card a { color: #1a237e; font-weight: bold; margin-top: 15px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <header class="main-header">...</header> 
+
+    <section class="content-section">
+        <div class="container">
+            <h2>Fakultas dan Program Studi</h2>
+            
+            <div class="faculty-grid">
+                
+                <div class="faculty-card">
+    <h3><i class="fas fa-desktop"></i> Fakultas Komputer</h3>
+    <p>Fakultas unggulan yang mencetak talenta digital masa depan.</p>
+    <ul>
+        <li>Bisnis Digital (S1)</li>
+        <li>Sistem Informasi (S1)</li>
+        <li>Komputerisasi Akuntansi (D3)</li>
+    </ul>
+    <a href="#" class="detail-link">Lihat Detail &rarr;</a>
+</div>
+
+<div class="faculty-card">
+    <h3><i class="fas fa-chart-line"></i> Fakultas Ekonomi & Bisnis</h3>
+    <p>Mempersiapkan wirausahawan dan manajer yang profesional.</p>
+    <ul>
+        <li>Manajemen Bisnis Syariah (S1)</li>
+        <li>Perbankan Syariah (S1)</li>
+    </ul>
+    <a href="#" class="detail-link">Lihat Detail &rarr;</a>
+</div>
+
+<div class="faculty-card">
+    <h3><i class="fas fa-graduation-cap"></i> Fakultas Keguruan & Ilmu Pendidikan</h3>
+    <p>Komitmen kami dalam mencetak guru yang berkarakter.</p>
+    <ul>
+        <li>Pendidikan Bahasa Inggris (S1)</li>
+        <li>Bimbingan Konseling (S1)</li>
+    </ul>
+    <a href="#" class="detail-link">Lihat Detail &rarr;</a>
+</div>
+
+<div class="faculty-card">
+    <h3><i class="fas fa-tractor"></i> Fakultas Pertanian</h3>
+    <p>Menciptakan inovator di bidang agribisnis dan teknologi pangan berkelanjutan.</p>
+    <ul>
+        <li>Agribisnis (S1)</li>
+        <li>Teknologi Pangan (S1)</li>
+    </ul>
+    <a href="#" class="detail-link">Lihat Detail &rarr;</a>
+</div>
+
+<div class="faculty-card">
+    <h3><i class="fas fa-cogs"></i> Fakultas Teknik</h3>
+    <p>Menghasilkan insinyur yang unggul dalam riset dan implementasi teknologi industri.</p>
+    <ul>
+        <li>Teknik Industri (S1)</li>
+        <li>Informatika (S1)</li>
+    </ul>
+    <a href="#" class="detail-link">Lihat Detail &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">...</footer>
+</body>
+</html>

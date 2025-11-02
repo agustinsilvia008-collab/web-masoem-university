@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Kampus - Ma'soem University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Gaya spesifik untuk halaman ini */
+        .content-section { padding: 80px 0; background-color: #f8f8f8; }
+        .content-section h2 { color: #1a237e; font-size: 2.5em; text-align: center; margin-bottom: 50px; }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .info-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+        .info-card:hover {
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
+        }
+        .info-card i {
+            font-size: 3em;
+            color: #007bff;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .info-card h3 { 
+            color: #1a237e; 
+            margin-bottom: 10px; 
+            font-size: 1.4em;
+        }
+        .info-card a {
+            color: #007bff;
+            font-weight: bold;
+            text-decoration: none;
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header class="main-header">...</header> 
+
+    <section class="content-section">
+        <div class="container">
+            <h2>Pusat Informasi Kampus</h2>
+            
+            <div class="info-grid">
+                
+                <div class="info-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>Kalender Akademik</h3>
+                    <p>Jadwal perkuliahan, libur, dan kegiatan penting tahunan.</p>
+                    <a href="#">Lihat Kalender &rarr;</a>
+                </div>
+
+                <div class="info-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Pengumuman</h3>
+                    <p>Informasi terbaru terkait beasiswa, ujian, dan acara kampus.</p>
+                    <a href="#">Lihat Pengumuman &rarr;</a>
+                </div>
+
+                <div class="info-card">
+                    <i class="fas fa-download"></i>
+                    <h3>Download Area</h3>
+                    <p>Akses formulir pendaftaran, panduan, dan dokumen akademik.</p>
+                    <a href="#">Download Dokumen &rarr;</a>
+                </div>
+
+                <div class="info-card">
+                    <i class="fas fa-university"></i>
+                    <h3>Fasilitas Kampus</h3>
+                    <p>Informasi lengkap mengenai laboratorium, perpustakaan, dan area umum.</p>
+                    <a href="#">Lihat Fasilitas &rarr;</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">...</footer>
+</body>
+</html>
